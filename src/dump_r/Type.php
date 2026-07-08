@@ -15,7 +15,7 @@ class Type {
 	public $depth	= null;		// depth that this node should be recursed to
 	public $inter	= null;		// intermediate value from classifier hook
 
-	public function __construct($class = [], Array $types = null, $length = null, Array $nodes = null, Array $classes = [], $value = null, $depth = null, $inter = null) {
+	public function __construct($class = [], ?Array $types = null, $length = null, ?Array $nodes = null, Array $classes = [], $value = null, $depth = null, $inter = null) {
 		$this->class	= $class;
 		$this->types	= $types;
 		$this->length	= $length;
